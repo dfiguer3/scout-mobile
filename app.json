@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Scout",
+    "slug": "scout-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#2CB5E8"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.scout.mobile"
+    },
+    "android": {
+      "package": "com.scout.mobile"
+    }
+  }
+}
